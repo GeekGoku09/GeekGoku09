@@ -148,7 +148,7 @@ Real-world data analytics experience analyzing logistics patterns, supply chain 
 
 - **GitHub**: [GeekGoku09](https://github.com/GeekGoku09)
 - **LinkedIn**: [Satya Venkata Gokul G](https://www.linkedin.com/in/satya-venkata-gokul-g)
-- **Portfolio**: [Anime-inspired portfolio](https://geekgoku09.github.io)
+- **Portfolio**: [Anime-inspired portfolio](https://geekgoku09.github.io/GeekGoku09/)
 - **Email**: Available upon request
 
 ---
